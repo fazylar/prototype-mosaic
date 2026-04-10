@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="app">
+
+<!-- PAGE 1 -->
+  <section id="page-1" class="page active bg-1">
+      <button class="btn-start" onclick="startGame()">
+        <img src="assets/btn-start.svg">
+  </section>
+
+<!-- PAGE 2 -->
+  <section id="page-2" class="page bg-2" onclick="showPage('page-loading')">
+  <div class="hint-overlay" id="hint">
+    <img src="assets/click.png" alt="click anywhere">
+  </div>
+  </section>
+
+<!-- PAGE 3 LOADING -->
+  <section id="page-loading" class="page bg-3">
+      <img src="assets/mascot loading.png" class="mascot-loading">
+  </section>
+
+<!-- PAGE 4 RANDOM CONTEXT  -->
+  <section id="page-valentine" class="page bg-4">
+    <button id="random-next-btn" class="random-next-btn" onclick="showPage('page-6')">
+      <img src="assets/btn-next.svg">
+    </button>
+  </section>
+
+  <section id="page-sandwich" class="page bg-4">
+   <button id="random-next-btn" class="random-next-btn" onclick="showPage('page-6')">
+      <img src="assets/btn-next.svg">
+  </section>
+
+  <section id="page-halloween" class="page bg-4">
+   <button id="random-next-btn" class="random-next-btn" onclick="showPage('page-6')">
+      <img src="assets/btn-next.svg">
+  </section>
+
+  </section>
+
+<!-- PAGE 5 RANGKAI FILM  -->
+  <section id="page-5" class="page bg-5">
+    <div class="btn-container">
+      <img src="assets/genre.png" class="btn-click" onclick="showPage('page-genre')">
+      <img src="assets/mc.png" class="btn-click" onclick="showPage('page-mc')">
+      <img src="assets/setting.png" class="btn-click" onclick="showPage('page-setting')">
+      <img src="assets/conflict.png" class="btn-click" onclick="showPage('page-conflict')">
+      <img src="assets/ending.png" class="btn-click" onclick="showPage('page-ending')">
+    </div>
+    <button id="main-next-btn" class="next-btn-global" style="display:none;" onclick="showPage('page-6')">
+      <img src="assets/btn-next.svg">
+    </button>
+  </section>
+
+  <!-- PAGE 5 OPSI  -->
+    <section id="page-genre" class="page bg-opsi-genre">
+      <img class="mascot-context" src="" alt="Mascot">
+      <img src="assets/judul-genre.png" class="header-opsi">
+      <div class="grid-opsi">
+        <div class="area-klik" onclick="pilihOpsi('genre', 'A')"></div>
+        <div class="area-klik" onclick="pilihOpsi('genre', 'B')"></div>
+        <div class="area-klik" onclick="pilihOpsi('genre', 'C')"></div>
+        <div class="area-klik" onclick="pilihOpsi('genre', 'D')"></div>
+      </div>
+      <button class="btn-back-global" onclick="showPage('page-5')">
+        <img src="assets/btn-back.svg">
+      </button>
+    </section>
+
+    <section id="page-mc" class="page bg-opsi-mc">
+      <img class="mascot-context" src="" alt="Mascot">
+      <img src="assets/judul-mc.png" class="header-opsi">
+      <div class="grid-opsi">
+        <div class="area-klik" onclick="pilihOpsi('mc', 'A')"></div>
+        <div class="area-klik" onclick="pilihOpsi('mc', 'B')"></div>
+        <div class="area-klik" onclick="pilihOpsi('mc', 'C')"></div>
+        <div class="area-klik" onclick="pilihOpsi('mc', 'D')"></div>
+      </div>
+      <button class="btn-back-global" onclick="showPage('page-5')">
+        <img src="assets/btn-back.svg">
+      </button>
+    </section>
+
+    <section id="page-setting" class="page bg-opsi-setting">
+      <img class="mascot-context" src="" alt="Mascot">
+      <img src="assets/judul-setting.png" class="header-opsi">
+      <div class="grid-opsi">
+        <div class="area-klik" onclick="pilihOpsi('setting', 'A')"></div>
+        <div class="area-klik" onclick="pilihOpsi('setting', 'B')"></div>
+        <div class="area-klik" onclick="pilihOpsi('setting', 'C')"></div>
+        <div class="area-klik" onclick="pilihOpsi('setting', 'D')"></div>
+      </div>
+      <button class="btn-back-global" onclick="showPage('page-5')">
+        <img src="assets/btn-back.svg">
+      </button>
+    </section>
+
+    <section id="page-conflict" class="page bg-opsi-conflict">
+      <img class="mascot-context" src="" alt="Mascot">
+      <img src="assets/judul-conflict.png" class="header-opsi">
+      <div class="grid-opsi">
+        <div class="area-klik" onclick="pilihOpsi('conflict', 'A')"></div>
+        <div class="area-klik" onclick="pilihOpsi('conflict', 'B')"></div>
+        <div class="area-klik" onclick="pilihOpsi('conflict', 'C')"></div>
+        <div class="area-klik" onclick="pilihOpsi('conflict', 'D')"></div>
+      </div>
+      <button class="btn-back-global" onclick="showPage('page-5')">
+        <img src="assets/btn-back.svg">
+      </button>
+    </section>
+
+    <section id="page-ending" class="page bg-opsi-ending">
+      <img class="mascot-context" src="" alt="Mascot">
+      <img src="assets/judul-ending.png" class="header-opsi">
+      <div class="grid-opsi">
+        <div class="area-klik" onclick="pilihOpsi('ending', 'A')"></div>
+        <div class="area-klik" onclick="pilihOpsi('ending', 'B')"></div>
+        <div class="area-klik" onclick="pilihOpsi('ending', 'C')"></div>
+        <div class="area-klik" onclick="pilihOpsi('ending', 'D')"></div>
+      </div>
+      <button class="btn-back-global" onclick="showPage('page-5')">
+        <img src="assets/btn-back.svg">
+      </button>
+    </section>
+
+<!-- PAGE 6 TESTING  -->
+  <section id="page-6" class="page bg-6">
+    <img class="mascot-yakin" src="" alt="mascot">
+    <div class="test-btn-container">
+      <img src="assets/testing.svg" class="btn-testing" onclick="prosesHitungSkor()">
+      <img src="assets/tidak.svg" class="btn-testing" onclick="showPage('page-5')">
+    </div>
+  </section>
+
+<!-- PAGE 7 HITUNG HASIL  -->
+  <section id="page-hitung-hasil" class="page bg-7">
+      <img src="assets/mascot loading.png" class="mascot-loading">
+  </section>
+
+<!-- PAGE 8 RESULT -->
+  <section id="page-bintang0" class="page bg-8">
+    <img src="assets/btn-next.svg" class="next-btn-standard" onclick="showPage('page-oh-no')">
+  </section>
+
+  <section id="page-bintang1" class="page bg-8">
+    <img src="assets/btn-next.svg" class="next-btn-standard" onclick="showPage('page-oh-no')">
+  </section>
+
+  <section id="page-bintang2" class="page bg-8">
+    <img src="assets/btn-next.svg" class="next-btn-standard" onclick="showPage('page-oh-no')">
+  </section>
+
+  <section id="page-bintang3" class="page bg-8">
+    <img src="assets/btn-next.svg" class="next-btn-standard" onclick="showPage('page-oh-no')">
+  </section>
+
+  <section id="page-bintang4" class="page bg-8">
+    <img src="assets/btn-next.svg" class="next-btn-standard" onclick="showPage('page-oh-no')">
+  </section>
+
+  <section id="page-bintang5" class="page bg-8">
+    <img src="assets/btn-next.svg" class="next-btn-standard" onclick="showPage('page-oh-no')">
+  </section>
+
+  <section id="page-oh-no" class="page bg-9">
+      <img src="assets/btn-next.svg" class="next-btn-standard" onclick="showPage('page-pilih-ott')">
+  </section>
+
+<!-- PAGE 9 PILIH OTT -->
+  <section id="page-pilih-ott" class="page">
+    <div class="ott-container">
+      <img src="assets/disney.png" class="ott-btn" onclick="showPage('page-edukasi')">
+      <img src="assets/netflix.png" class="ott-btn" onclick="showPage('page-edukasi')">
+      <img src="assets/prime.png" class="ott-btn" onclick="showPage('page-edukasi')">
+      <img src="assets/hbo.png" class="ott-btn" onclick="showPage('page-edukasi')">
+      <img src="assets/vidio.png" class="ott-btn" onclick="showPage('page-edukasi')">
+      <img src="assets/aptv.png" class="ott-btn" onclick="showPage('page-edukasi')">
+    </div>
+  </section>
+
+<!-- PAGE 10 EDUKASI  -->
+  <section id="page-edukasi" class="page" onclick="showPage('page-playagain')">
+    <div class="hint-overlay show">
+        <img src="assets/click.png" alt="click anywhere" style="width:120px">
+    </div>
+  </section>
+
+<!-- PAGE 11 PLAY AGAIN  -->
+  <section id="page-playagain" class="page">
+      <button class="btn-playagain" onclick="location.reload()">
+        <img src="assets/btn-playagain.svg" style="width:100%">
+      </button>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
